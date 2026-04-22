@@ -1,0 +1,90 @@
+import { Comment, Video } from '@/lib/types';
+
+export const categories = ['All', 'Trending', 'Lifestyle', 'Fashion', 'Fitness', 'Beauty', 'Creators'];
+
+export const defaultVideos: Video[] = [
+  {
+    id: 'city-nights',
+    title: 'City Nights Cinematic Reel',
+    creatorName: 'Nova Studio',
+    creatorSlug: 'nova-studio',
+    category: 'Trending',
+    views: '182K views',
+    uploaded: '2 days ago',
+    duration: '08:24',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://www.w3schools.com/html/mov_bbb.mp4',
+    description: 'A polished StreamTube demo video card ready for your own legal uploads.',
+  },
+  {
+    id: 'workspace-tour',
+    title: 'Creator Workspace Tour',
+    creatorName: 'Ariana Cole',
+    creatorSlug: 'ariana-cole',
+    category: 'Lifestyle',
+    views: '74K views',
+    uploaded: '5 days ago',
+    duration: '12:10',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    description: 'Use this layout for tours, tutorials, interviews, and long-form creator content.',
+  },
+  {
+    id: 'fashion-lookbook',
+    title: 'Weekend Fashion Lookbook',
+    creatorName: 'Maya Stone',
+    creatorSlug: 'maya-stone',
+    category: 'Fashion',
+    views: '201K views',
+    uploaded: '1 week ago',
+    duration: '06:52',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://www.w3schools.com/html/movie.mp4',
+    description: 'Short-form and mid-form content fits this responsive feed cleanly.',
+  },
+  {
+    id: 'fitness-flow',
+    title: 'Morning Fitness Flow',
+    creatorName: 'Jordan Lee',
+    creatorSlug: 'jordan-lee',
+    category: 'Fitness',
+    views: '58K views',
+    uploaded: '3 days ago',
+    duration: '09:31',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://www.w3schools.com/html/mov_bbb.mp4',
+    description: 'Ideal for classes, coaching, or general creator publishing.',
+  },
+  {
+    id: 'beauty-session',
+    title: 'Beauty Studio Session',
+    creatorName: 'Nina Brooks',
+    creatorSlug: 'nina-brooks',
+    category: 'Beauty',
+    views: '92K views',
+    uploaded: '6 days ago',
+    duration: '04:48',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1521119989659-a83eee488004?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    description: 'Great for product demos, tutorials, and polished media snippets.',
+  },
+  {
+    id: 'interview-episode-1',
+    title: 'Studio Interview Episode 01',
+    creatorName: 'StreamHouse',
+    creatorSlug: 'streamhouse',
+    category: 'Creators',
+    views: '31K views',
+    uploaded: '9 days ago',
+    duration: '10:05',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop',
+    videoUrl: 'https://www.w3schools.com/html/movie.mp4',
+    description: 'Perfect for series content, interviews, and episodic releases.',
+  }
+];
+
+export const defaultComments: Comment[] = [
+  { id: '1', videoId: 'city-nights', user: 'Olivia', text: 'Love this layout. Great pacing and clean visuals.' },
+  { id: '2', videoId: 'city-nights', user: 'Marcus', text: 'This would work really well with real uploads and channel pages.' },
+  { id: '3', videoId: 'workspace-tour', user: 'Zara', text: 'The watch page and recommendations feel polished already.' }
+];
